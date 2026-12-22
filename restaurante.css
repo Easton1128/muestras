@@ -1,0 +1,29 @@
+:root{--cuerpo:Candara,Optima,"Segoe UI","Noto Sans","PingFang SC","Microsoft YaHei",sans-serif;--num:"Bahnschrift","DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;--tinta:#14204a;--fondo:#fbfcfe;--accion:#1d3c9e;--sobre:#fff;--linea:#b9c6e2;--foco:#c8302b;--r:6px;--lavado:#e4ecf8;--celadon:#cfe3d8;--sello:#c8302b}
+.sup{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 20px;max-width:1080px;margin:auto}.sup b{font-size:21px}.sup small{display:block;font-size:14px}
+.portada{background:var(--accion);color:#fff;padding:26px 20px 30px}
+.portada>div{max-width:1040px;margin:auto}
+.portada h1{font-size:clamp(30px,8vw,50px);line-height:1.08;font-weight:700;max-width:15ch}
+.portada p{max-width:46ch;margin:10px 0 18px}
+.marca{display:flex;align-items:stretch;gap:12px;max-width:560px}
+.marca input{width:150px;height:92px;border:0;border-radius:6px;font:700 60px/1 var(--num);text-align:center;color:var(--accion);background:#fff;font-variant-numeric:lining-nums tabular-nums}
+.marca .sal{flex:1;display:grid;align-content:center;gap:6px;min-width:0}.marca .sal b{font-size:19px;line-height:1.2}
+.marca .bt{background:#fff;color:var(--accion);min-height:44px;padding:6px 16px;justify-self:start}
+.portada .rap{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:20px}.portada .rap a{min-height:44px;display:inline-flex;align-items:center}
+.pest{position:sticky;top:0;z-index:5;background:var(--fondo);border-bottom:2px solid var(--accion)}
+.pest div{display:flex;max-width:1080px;margin:auto;padding:0 12px}.pest button{flex:1;min-height:54px;font-weight:700;padding:0 6px}.pest button[aria-selected=true]{box-shadow:inset 0 -5px 0 var(--accion)}
+main{max-width:1040px;margin:auto;padding:22px 20px 40px}
+h2{font-size:29px;line-height:1.15;margin:6px 0 12px}
+details{margin:0 0 20px;background:var(--lavado);border-radius:6px;padding:0 14px}summary{min-height:50px;display:flex;align-items:center;font-weight:700;cursor:pointer}summary{justify-content:space-between}summary::after{content:'+';font-size:26px;font-weight:400}details[open] summary::after{content:'−'}.marca input::placeholder{color:#a9b7dc}details>div{display:flex;flex-wrap:wrap;gap:4px 16px;padding:0 0 14px}details label{display:inline-flex;align-items:center;gap:8px;min-height:44px}details input{width:20px;height:20px;accent-color:var(--accion)}
+.cat{margin:0 0 30px}.cat ul{list-style:none;padding:0}
+@media(min-width:820px){.cat ul{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}}
+.plato{display:grid;grid-template-columns:58px 1fr auto;gap:2px 12px;padding:14px 0;border-bottom:1px solid var(--linea);align-items:start}
+.plato .n{font:700 27px/1.1 var(--num);color:var(--accion);font-variant-numeric:lining-nums tabular-nums}.plato h3{font-size:18px;line-height:1.25;font-weight:700}
+.plato .alerg{font-size:14px;color:#46527a}.plato .et{font-size:14px;color:#1f6147;font-weight:700}.plato .der{display:grid;justify-items:end;gap:8px}.plato .pr{font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+.plato .mas{width:48px;height:44px;border-radius:6px;background:var(--accion);color:#fff;font-size:24px;line-height:1}.plato.fin{opacity:.6}
+.barra{position:fixed;inset:auto 0 0 0;z-index:9;background:#fff;border-top:1px solid var(--linea);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.barra>div{max-width:560px;margin:auto}
+.regalo{font-size:15px;margin:0 0 8px}.regalo i{display:block;height:6px;border-radius:3px;background:var(--lavado);margin-top:4px;overflow:hidden}.regalo i span{display:block;height:100%;background:var(--sello)}.regalo.si{color:#9c1f1b;font-weight:700}
+.linea{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--linea)}.linea input{grid-column:1/-1;min-height:44px;border:1px solid var(--linea);border-radius:6px;padding:6px 10px;width:100%}
+.dos{grid-template-columns:1fr 1fr}
+.precios{width:100%;border-collapse:collapse;margin:0 0 14px}.precios th,.precios td{padding:11px 6px;text-align:left;border-bottom:1px solid var(--linea)}.precios td{font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+.norma{padding-left:20px;margin:0 0 24px;max-width:62ch}.norma li{margin:0 0 6px}
+.reserva,.hecho{max-width:560px}.cod{font:700 46px/1.1 var(--num);color:var(--accion);margin:8px 0}
